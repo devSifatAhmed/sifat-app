@@ -1,0 +1,15 @@
+button[data-button-type="tab"]{
+    /* background: #dfdfdf; */
+    border: none;
+    outline: none;
+    cursor: pointer;
+    max-width: fit-content;
+    padding: 8px 15px;
+    border-radius: 6px;
+    color: #444;
+    transition: background 0.21s ease-in-out;
+}
+button[data-button-type="tab"].active,
+button[data-button-type="tab"]:hover{
+    background: #dfdfdf;
+}
