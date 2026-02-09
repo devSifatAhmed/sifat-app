@@ -1,0 +1,16 @@
+.custom_progress_bar{
+    width: 100%;
+    background: #E3E3E3;
+    height: 8px;
+    border-radius: 100px;
+    position: relative;
+    overflow: hidden;
+}
+.custom_progress_bar .custom_progress_bar_fill{
+    position: absolute;
+    width: var(---);
+    height: 100%;
+    left: 0;
+    top: 0;
+    background: #303030;
+}
